@@ -2,7 +2,7 @@
 
 **Aim** : Developed a multi-hop RAG-powered GRC intelligence platform leveraging LLM-based reasoning, hybrid retrieval and dependency analysis to identify cascading risks, policy contradictions and regulatory compliance gaps across enterprise documentation.
 
-### How DominoAI fits into GRC
+## How DominoAI fits into GRC
 
 <img width="620" height="154" alt="image" align="center" src="https://github.com/user-attachments/assets/1a24a806-b7b9-426f-9c30-367b42e69920" />
 
@@ -12,11 +12,11 @@ DominoAI retrieves relevant regulatory documents, corporate policies, vendor agr
 
 <img width="517" height="282" alt="image" align="center" src="https://github.com/user-attachments/assets/f23c6f01-5088-47b2-866e-a1fb98996194" />
 
-### Features
+## Features
 
 <img width="613" height="243" alt="image" src="https://github.com/user-attachments/assets/fdcc356d-6de5-4dd2-ac4d-54a329ecec32" />
 
-### Why the RAG architecture is interesting
+## Why the RAG architecture is interesting
 Unlike conventional RAG, where retrieval happens primarily in response to the original question, DominoAI performs iterative retrieval to investigate downstream consequences.
 
 <img width="575" height="543" alt="image" align="center" src="https://github.com/user-attachments/assets/929b7654-500c-4f9d-9d44-2863b2b0b819" />
@@ -29,6 +29,57 @@ Unlike conventional RAG, where retrieval happens primarily in response to the or
 - Graph visualization
 - Evidence verification and hallucination mitigation
 - Domain-specific RAG evaluation
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Large Language Models | OpenAI API, Ollama |
+| RAG Framework | LangChain |
+| Multi-Hop RAG & Orchestration | LangGraph |
+| Embedding Models | Hugging Face Sentence Transformers |
+| Vector Database | Qdrant |
+| Hybrid Retrieval | BM25, Semantic Vector Search |
+| Reranking | BGE Cross-Encoder |
+| Document Processing | PyMuPDF |
+| Data Processing | Pandas, NumPy |
+| Structured Outputs & Validation | Pydantic |
+| Graph Construction | NetworkX |
+| Backend & REST APIs | FastAPI |
+| Frontend | Streamlit |
+| Data Visualization | Plotly |
+| Report Generation | ReportLab |
+| RAG Evaluation | Ragas |
+| Observability & Tracing | LangSmith |
+| Testing | Pytest |
+| Containerization | Docker |
+| Version Control & CI/CD | Git, GitHub, GitHub Actions |
+
+## 🧠 Core AI & Engineering Techniques
+
+- Retrieval-Augmented Generation (RAG)
+- Multi-Hop Retrieval and Reasoning
+- Hybrid Search and Cross-Encoder Reranking
+- LLM-Based Query Decomposition
+- Semantic Chunking and Metadata Filtering
+- Dense Vector Embeddings
+- Structured LLM Outputs
+- Evidence-Grounded Reasoning
+- Natural Language Inference
+- Cross-Document Contradiction Detection
+- Compliance Gap Analysis
+- Cascading Risk and Dependency Modelling
+- Hallucination Mitigation and Citation Verification
+- RAG Performance Evaluation
+
+## 📚 Knowledge Base
+
+- NIST Cybersecurity Framework (CSF)
+- NIST AI Risk Management Framework (AI RMF)
+- NIST SP 800-53 Security and Privacy Controls
+- Publicly Available Enterprise Policies
+- Corporate Governance and Risk Management Documents
 
 
 
