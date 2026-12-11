@@ -1,2 +1,35 @@
-# DominoAI-RAG-powered-risk-intelligence-platform
-A multi-hop RAG-powered change impact and risk intelligence platform for enterprise GRC.
+# DominoAI- A multi-hop RAG-powered change impact and risk intelligence platform for enterprise GRC
+
+**Aim** : Developed a multi-hop RAG-powered GRC intelligence platform leveraging LLM-based reasoning, hybrid retrieval and dependency analysis to identify cascading risks, policy contradictions and regulatory compliance gaps across enterprise documentation.
+
+### How DominoAI fits into GRC
+
+<img width="620" height="154" alt="image" align="center" src="https://github.com/user-attachments/assets/1a24a806-b7b9-426f-9c30-367b42e69920" />
+
+### Example use case
+Imagine a new data protection requirement mandates that customer records must be stored within national borders.
+DominoAI retrieves relevant regulatory documents, corporate policies, vendor agreements and technical documentation to generate an impact map.
+
+<img width="517" height="282" alt="image" align="center" src="https://github.com/user-attachments/assets/f23c6f01-5088-47b2-866e-a1fb98996194" />
+
+### Features
+
+<img width="613" height="243" alt="image" src="https://github.com/user-attachments/assets/fdcc356d-6de5-4dd2-ac4d-54a329ecec32" />
+
+### Why the RAG architecture is interesting
+Unlike conventional RAG, where retrieval happens primarily in response to the original question, DominoAI performs iterative retrieval to investigate downstream consequences.
+
+<img width="575" height="543" alt="image" align="center" src="https://github.com/user-attachments/assets/929b7654-500c-4f9d-9d44-2863b2b0b819" />
+
+**Contains:** 
+- Multi-hop RAG and iterative retrieval
+- LLM reasoning and query decomposition
+- Hybrid search and reranking
+- Structured LLM outputs
+- Graph visualization
+- Evidence verification and hallucination mitigation
+- Domain-specific RAG evaluation
+
+
+
+
