@@ -1,0 +1,4 @@
+method,chunks,mean_chars,max_chars,cross_page_chunks,control_chunks
+fixed,2030,999.24,1000,655,1081
+recursive,2553,726.04,1000,577,1139
+section_aware,2753,669.95,1000,575,1386

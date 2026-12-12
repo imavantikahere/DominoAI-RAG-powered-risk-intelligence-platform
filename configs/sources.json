@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "nist_csf_2.pdf",
+    "title": "NIST Cybersecurity Framework 2.0",
+    "version": "2.0",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+  },
+  {
+    "filename": "nist_ai_rmf.pdf",
+    "title": "NIST AI Risk Management Framework",
+    "version": "1.0",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  },
+  {
+    "filename": "nist_sp_800_53.pdf",
+    "title": "NIST SP 800-53",
+    "version": "Revision 5",
+    "url": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  }
+]
