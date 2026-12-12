@@ -2,9 +2,7 @@
 
 **Aim** : Developed a multi-hop RAG-powered GRC intelligence platform leveraging LLM-based reasoning, hybrid retrieval and dependency analysis to identify cascading risks, policy contradictions and regulatory compliance gaps across enterprise documentation.
 
-## How DominoAI fits into GRC
-
-## Governance, Risk & Compliance
+## How DominoAI fits into GRC (Governance, Risk & Compliance)
 
 <table>
   <tr>
