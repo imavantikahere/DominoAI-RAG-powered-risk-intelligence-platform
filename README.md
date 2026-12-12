@@ -4,7 +4,27 @@
 
 ## How DominoAI fits into GRC
 
-<img width="620" height="154" alt="image" align="center" src="https://github.com/user-attachments/assets/1a24a806-b7b9-426f-9c30-367b42e69920" />
+## Governance, Risk & Compliance
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏛️ Governance</h3>
+      Identify how policy changes affect internal processes,
+      responsibilities and organizational controls.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛡️ Risk</h3>
+      Discover downstream risks, operational dependencies
+      and potential unintended consequences.
+    </td>
+    <td width="33%" valign="top">
+      <h3>📋 Compliance</h3>
+      Identify potentially affected regulatory requirements,
+      controls and compliance gaps.
+    </td>
+  </tr>
+</table>
 
 ### Example use case
 Imagine a new data protection requirement mandates that customer records must be stored within national borders.
