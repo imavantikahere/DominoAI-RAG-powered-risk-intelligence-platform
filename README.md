@@ -30,6 +30,43 @@ Unlike conventional RAG, where retrieval happens primarily in response to the or
 - Evidence verification and hallucination mitigation
 - Domain-specific RAG evaluation
 
+
+## System Architecture
+
+```mermaid
+flowchart TD
+
+    A[External GRC Frameworks] --> C[Document Ingestion]
+    B[Enterprise Policies] --> C
+
+    C --> D[Chunking and Metadata]
+    D --> E[Embeddings and Vector DB]
+
+    F[User Proposes Organizational Change] --> G[LLM Query Decomposition]
+
+    E --> H[Hybrid Retrieval and Reranking]
+    G --> H
+
+    H --> I[Change Impact Analyzer]
+    I --> J[Multi-hop Risk Discovery]
+
+    E --> K[Follow-up Evidence Retrieval]
+    J --> K
+
+    K --> L[Compliance Gap Detector]
+    K --> M[Policy Contradiction Detector]
+
+    L --> N[Evidence Validation]
+    M --> N
+    J --> N
+
+    N --> O[AI Mitigation Advisor]
+    O --> P[Impact Graph and GRC Report]
+    P --> Q[Evaluation and Monitoring]
+
+    classDef default fill:#E0F2FE,stroke:#B0D4E8,color:#005A91,stroke-width:1px,rx:10,ry:10;
+```
+
 ## 🛠️ Tech Stack
 
 | Category | Technologies |
